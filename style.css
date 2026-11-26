@@ -172,7 +172,6 @@ a:hover {
 /* Footer */
 
 #footer {
-	height: 60px;
 	margin: 0 auto;
 	padding: 20px 0px 0px 0px;
 	background: #000000
@@ -195,7 +194,15 @@ a:hover {
 	height: 300px;
 	background: url(images/img04.jpg) no-repeat center bottom;
 }
+/* ---------- Footer Links ----------------------------------------------- */
+#footer a {
+    color: #0066cc;            /* bright blue – same as the email link        */
+    text-decoration: none;     /* optional – removes the underline if you prefer */
+}
 
+#footer a:hover {
+    text-decoration: underline; /* optional – subtle hover cue */
+}
 
 /* Three Column Content */
 
@@ -247,3 +254,40 @@ a:hover {
 	padding: 1em 2em;
 	color: #FFFFFF;
 }
+/* --------------------------------------------- */
+/* 1️⃣  Make the whole “photo + contact” unit a  */
+/*     centered block inside the page */
+.faculty-bio .container-fluid{
+    max-width:1200px;          /* gives the two‑column set a fixed width  */
+    margin:0 auto;             /* centers that block on the page         */
+}
+
+/* 2️⃣  Stack the photo and its copy vertically and keep the column  */
+.col-faculty-headshot{
+    margin:0 auto;                                  /* centre the column             */
+    display:flex;
+    flex-direction:column;                          /* photo above, copy below       */
+    align-items:center;                              /* centre each item horizontally */
+}
+
+/* 3️⃣  Keep the contact copy centered within the column  */
+.faculty-contact-info{
+    margin-top:15px;
+    text-align:center;                               /* centre title / school / email */
+    color:inherit;                                   /* use page’s default colour     */
+}
+
+/* 4️⃣  Make only the e‑mail stand out  */
+.faculty-contact-info a{
+    font-weight:700;
+    font-size:1.25em;                                 /* 25 % larger than normal text */
+    color:#0066cc;                                   /* bright blue that you wanted   */
+    text-decoration:none;                            /* optional – removes underline   */
+}
+
+/* 5️⃣  (Optional) keep the bio paragraph text centred, if needed */
+.faculty-bio-info{
+    text-align:center;   /* this keeps the body copy centred in its column   */
+}
+
+/* --------------------------------------------- */
